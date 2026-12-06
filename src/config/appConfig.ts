@@ -1,0 +1,10 @@
+export const AppConfig = {
+  PRODUCTS_SHEET_ID: '12VE_RqpWW25WoFgjU6Mnoa43ZhOy86SkBCEMXZM-hzU',
+  USERS_SHEET_ID: '1-W8NmWXNP3_8VrT29c4ubSZuHeqg21vOzBS8zT21IZs',
+  AVATAR_FOLDER_ID: '1kEv6xD_h2JuGNgH14SFlst9xK6Pgf4qv',
+  DEFAULT_APPS_SCRIPT_URL:
+    'https://script.google.com/macros/s/AKfycbymjOi0sFNSl9nGcA7FgWCGQ__A9FozO96wj0iRPbPkHgWkvW-of37bvUn749Hxacp0Gg/exec',
+  APP_SECRET: 'PREMIUM_SHOP_2026_SECRET',
+  AUTO_SYNC_INTERVAL_MS: 5000,
+  MIN_PASSWORD_LENGTH: 6,
+} as const;
